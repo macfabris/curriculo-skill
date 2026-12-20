@@ -1,6 +1,6 @@
 # Skill de curriculo
 
-Skill para analisar curriculos, adaptar a vaga e gerar documentos HTML/PDF em portugues, ingles e frances.
+Skill para analisar curriculos, adaptar a vaga e gerar documentos HTML/PDF em portugues, ingles e frances e outras linguás.
 
 ## Instalacao
 
