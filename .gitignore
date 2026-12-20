@@ -1,0 +1,8 @@
+*.pdf
+*.docx
+*.png
+__pycache__/
+.venv/
+venv/
+pylib/
+scratchpad/

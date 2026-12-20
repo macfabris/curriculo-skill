@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Nome Sobrenome - Resume</title>
+<style>
+@page { size: Letter; margin: 0.45in 0.55in 0.4in 0.55in; }
+:root { --navy:#1f3864; --text:#1f2937; --muted:#4b5563; }
+* { box-sizing:border-box; }
+body { margin:0; font-family:Calibri,"Segoe UI",Arial,sans-serif; font-size:10.2pt; line-height:1.24; color:var(--text); }
+header { padding-bottom:8px; border-bottom:2px solid var(--navy); }
+h1 { margin:0; font-size:22pt; line-height:1.05; color:var(--navy); }
+.headline { margin:3px 0 4px; font-size:11pt; font-weight:700; }
+.contact { margin:0; font-size:9.5pt; color:var(--muted); }
+h2 { margin:10px 0 4px; padding-bottom:1px; font-size:10.6pt; text-transform:uppercase; letter-spacing:.8px; color:var(--navy); border-bottom:1px solid var(--navy); }
+p { margin:0; }
+.skills,.rows { margin:0; padding:0; list-style:none; }
+.skills li,.rows li { margin-bottom:1px; }
+.job { margin-top:7px; break-inside:avoid; }
+.job-head { display:flex; justify-content:space-between; align-items:baseline; gap:12px; }
+.role { font-weight:700; font-size:10.5pt; }
+.role span { font-weight:400; color:var(--muted); }
+.dates { font-weight:700; white-space:nowrap; font-size:9.9pt; }
+ul.bullets { margin:2px 0 0; padding-left:15px; }
+ul.bullets li { margin:0 0 1px; padding-left:2px; break-inside:avoid; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Nome Sobrenome</h1>
+  <p class="headline">Cargo-alvo | Especialidade</p>
+  <p class="contact">Cidade, UF, Pais · telefone · email · linkedin.com/in/perfil</p>
+</header>
+<h2>Professional Summary</h2>
+<p>Resumo factual de 3 a 4 linhas, com experiencia, especialidade e resultados confirmados.</p>
+<h2>Technical Skills</h2>
+<ul class="skills">
+  <li><b>Languages &amp; Backend:</b> Item · Item</li>
+  <li><b>Data &amp; Messaging:</b> Item · Item</li>
+  <li><b>Cloud &amp; DevOps:</b> Item · Item</li>
+</ul>
+<h2>Professional Experience</h2>
+<div class="job">
+  <div class="job-head"><div class="role">Cargo <span>· Empresa · Cidade</span></div><div class="dates">Jan 2024 – Present</div></div>
+  <ul class="bullets">
+    <li>Verbo no passado + acao + resultado confirmado.</li>
+  </ul>
+</div>
+<h2>Education &amp; Certifications</h2>
+<ul class="rows">
+  <li><b>Curso</b> · Instituicao · 2024</li>
+  <li><b>Certificacao oficial</b></li>
+</ul>
+</body>
+</html>
