@@ -83,13 +83,18 @@ def main():
         sys.exit(f"ERRO {error}")
 
     pdfium = load_pdfium(args.pylib)
+    if args.paginas and not pdfium:
+        sys.exit("ERRO pypdfium2 e pillow sao necessarios para verificar o limite de paginas")
+
+    falhas = []
     for html in args.htmls:
         html = html.resolve()
         pdf = html.with_suffix(".pdf")
         try:
             gerar_pdf(navegador, html, pdf)
         except RuntimeError as error:
-            print(f"ERRO {error}")
+            falhas.append(f"{html}: {error}")
+            print(f"ERRO {html}: {error}")
             continue
         if not pdfium:
             print(f"PDF {pdf} (pypdfium2 nao instalado; paginas nao renderizadas)")
@@ -99,6 +104,12 @@ def main():
         if args.paginas and len(textos) > args.paginas:
             extra = " ".join(texto.strip() for texto in textos[args.paginas:])
             print(f"SOBRA depois da pagina {args.paginas}: {extra[:400]}")
+            falhas.append(
+                f"{pdf}: {len(textos)} paginas; limite definido: {args.paginas}"
+            )
+
+    if falhas:
+        sys.exit("ERRO verificacao dos PDFs falhou:\n" + "\n".join(falhas))
 
 
 if __name__ == "__main__":
